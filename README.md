@@ -1291,3 +1291,23 @@ For the extended ChatGPT Pro / Claude Code architecture and capability matrix, s
 ## License
 
 MIT
+
+
+## FAQ / Common Questions
+
+### What problem does Pro Agent Bridge solve?
+
+It gives a ChatGPT Developer Mode session bounded tools for one local repository and provides a written handoff path to a locally run Claude Code watcher.
+
+### Is it a hosted service or a model proxy?
+
+No. It is a local MCP bridge. It does not provide models, bypass quotas, or act as an OS sandbox.
+
+### How do I start it?
+
+Build from source with Node.js 20 or later, run `codexpro setup` inside the target repository, then use `codexpro start`. Read [`SECURITY.md`](SECURITY.md) before exposing a tunnel.
+
+## Related Projects & Author
+
+- [Codex Skills Public Collection](https://github.com/zhouyi-xiaoxiao/codex-skills-public-collection) provides reusable agent skills.
+- [Author and portfolio](https://zhouyixiaoxiao.com/) · [GitHub](https://github.com/zhouyi-xiaoxiao).

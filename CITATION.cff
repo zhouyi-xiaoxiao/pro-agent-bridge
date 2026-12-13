@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "Pro Agent Bridge"
+authors:
+  - family-names: Zhouyi
+    given-names: Xiaoxiao
+    affiliation: University of Bristol
+    website: https://zhouyixiaoxiao.com/
+repository-code: https://github.com/zhouyi-xiaoxiao/pro-agent-bridge
+url: https://github.com/zhouyi-xiaoxiao/pro-agent-bridge
+license: MIT
+keywords:
+  - mcp
+  - chatgpt-developer-mode
+  - local-tools
+  - claude-code
+  - agent-handoff
+  - nodejs
+  - typescript
+  - developer-tools
+  - workspace-automation
+  - security
+abstract: "A local MCP bridge that lets ChatGPT Developer Mode inspect, edit, verify, and hand off work for one repository through explicit local tools."
