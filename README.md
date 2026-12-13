@@ -11,6 +11,8 @@ It is a continuation of [CodexPro](https://github.com/rebel0789/codexpro) by reb
 
 The design is in [EXTENDED_PRO_CLAUDE_BRIDGE.md](EXTENDED_PRO_CLAUDE_BRIDGE.md) and [TECHNICAL_ARCHITECTURE.md](TECHNICAL_ARCHITECTURE.md).
 
+**Status & Compatibility (checked 2026-12-13).** The example token is a placeholder only and remains within the local-only boundary.
+
 **Status.** The code was branched from CodexPro's main branch on 26 June 2026 (version 0.28.5) and last changed on 29 June 2026; later commits (November 2026) update documentation only. As of November 2026 it is in daily use by its author. Upstream has moved on since then, and the npm package `codexpro` (0.30.x) does not include the additions above.
 
 [中文 README](README_ZH.md) · [FAQ](FAQ.md) · [Security](SECURITY.md) · [Stable URL guide](docs/DOMAIN_SETUP.md) · [Changelog](CHANGELOG.md)
